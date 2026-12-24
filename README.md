@@ -10,3 +10,4 @@ Single-File Web Apps:
 * <https://tiddlywiki.com/> - a "highly customizable non-linear personal notebook and wiki that runs entirely in a single HTML file"
 * <https://slingcode.net/> - a "personal computing platform in a single html file."
 * <https://feather.wiki/> - "a lightning-fast infinitely extensible tool for creating non-linear notebooks, databases, and wikis. Inspired by TiddlyWiki"
+* <https://ariel-hi.github.io/pixel-sprig/editor.html> - draw a 7×7 pixel stamp and export it as a transparent PNG or a repeating SVG divider
