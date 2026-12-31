@@ -10,3 +10,4 @@ Single-File Web Apps:
 * <https://tiddlywiki.com/> - a "highly customizable non-linear personal notebook and wiki that runs entirely in a single HTML file"
 * <https://slingcode.net/> - a "personal computing platform in a single html file."
 * <https://feather.wiki/> - "a lightning-fast infinitely extensible tool for creating non-linear notebooks, databases, and wikis. Inspired by TiddlyWiki"
+* <https://founden-bot.github.io/us-peptide-prices/clinic-bill-check.html> - compares two clinic payment plans and saves an offline copy with your numbers, so you can reopen and edit it later
